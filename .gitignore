@@ -1,0 +1,4 @@
+save*.dat
+*.log
+tmp/
+resources/gfx/ui/streak_note_source.png
